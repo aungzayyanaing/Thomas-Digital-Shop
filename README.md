@@ -47,7 +47,7 @@ Ordering is completed through Telegram; the site itself does not process a payme
 
 ## View the site locally
 
-No build step is needed. Open `index.html` in a browser, or serve the folder with any static file server. The page loads Tailwind CSS, Font Awesome, and the Plus Jakarta Sans font from CDNs, so an internet connection is needed for those assets to load as designed.
+No build step is needed. Open `index.html` in a browser, or serve the folder with any static file server. The page loads Tailwind CSS, Font Awesome, and the Plus Jakarta Sans font from CDNs, and its product images from external hosts, so an internet connection is needed for those assets to load as designed.
 
 ## Files in this repository
 
