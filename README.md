@@ -55,6 +55,7 @@ No build step is needed. Open `index.html` in a browser, or serve the folder wit
 - `ThomasDigitalShop.jpg` — the shop image referenced by the site (favicon)
 - `LICENSE` — MIT License
 - `README.md` — this file
+-  `DAILY_LOG.md` - daily log entries
 
 ## Scope
 
